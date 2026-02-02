@@ -1,2 +1,3 @@
-# Abdullahmubin
-Self-taught developer &amp; aspiring entrepreneur. Building digital businesses, learning daily, and working toward financial freedom.
+# Hi, I'm Abdullah Al Mubin! 👋
+
+Self-taught developer & aspiring entrepreneur. Building digital businesses, learning daily, and working toward financial freedom.
